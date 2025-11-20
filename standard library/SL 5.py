@@ -1,0 +1,9 @@
+import json
+json.dump()
+
+studenti = [
+    {"nome": "Mario", "voto": 8},
+    {"nome": "Luigi", "voto": 9},
+    {"nome": "Anna", "voto": 7}
+]
+
